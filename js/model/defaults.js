@@ -136,7 +136,7 @@ export const DEFAULTS = {
   ],
   "experience": [
     {
-      "period": "02/2022 – Presente",
+      "period": "06/2022 – Presente",
       "color": "g",
       "title": "Analista de CRM e Desenvolvedor Web",
       "company": "FECAP — São Paulo, SP",
