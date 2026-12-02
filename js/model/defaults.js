@@ -10,7 +10,7 @@ export const DEFAULTS = {
     "role": "Analista de CRM · Desenvolvedor Web · Data Science",
     "location": "Freguesia do Ó — São Paulo, SP",
     "phone": "(11) 99297-8652",
-    "email": "degofagundes088@gmail.com",
+    "email": "antonio.cardoso02@outlook.com",
     "linkedin": "www.linkedin.com/in/antonio-carlos-cardoso/",
     "github": "github.com/Degocardoso",
     "whatsapp": "5511992978652",
@@ -445,7 +445,7 @@ export const DEFAULTS = {
       "color": "c",
       "title": "Tecnólogo em Data Science",
       "company": "FIAP",
-      "description": "Machine Learning, Deep Learning e estatística aplicada, Big Data e integração de dados, Data Warehousing, Cloud Solutions, governança de dados, SQL e visualização de dados."
+      "description": "Machine Learning, Deep Learning e estatística aplicada; Big Data com Spark e Kafka; Data Warehousing (Star Schema); nuvem AWS e GCP com Docker; bancos SQL e NoSQL (MongoDB); Power BI e Tableau; governança de dados e LGPD."
     },
     {
       "period": "2022",
